@@ -3,6 +3,9 @@
 React + TypeScript frontend, Node.js backend (plain `http`, no framework), SQLite via Node's built-in `node:sqlite`.
 Four columns (Backlog, Todo, In Progress, Done); several browsers can edit the same board and see each other's changes live.
 
+**Live demo:** https://collaborative-kanban-63ws.onrender.com/
+(Free tier: the first load after inactivity can take up to a minute. Admin panel: `/admin`.
+
 ## Install and run
 
 Requires **Node 22.5+** (for `node:sqlite`).
@@ -93,4 +96,4 @@ the card is removed and the user is told.
 
 ## Coding agents used
 
-Claude (Anthropic) wrote the initial implementation; the design decisions above were chosen and reviewed by the author. Edit this line to match what you actually used.
+Claude (Anthropic).
