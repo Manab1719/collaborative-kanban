@@ -1,0 +1,9 @@
+{
+  "name": "kanban-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/index.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning src/index.js"
+  }
+}

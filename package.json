@@ -1,0 +1,14 @@
+{
+  "name": "collaborative-kanban",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "install:all": "npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client install && npm --prefix client run build",
+    "start": "node --disable-warning=ExperimentalWarning server/src/index.js",
+    "test": "node --test --disable-warning=ExperimentalWarning server/test/api.test.js client/src/boardState.test.ts"
+  }
+}
